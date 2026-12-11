@@ -1,11 +1,6 @@
 {
   "updates": [
     {
-      "who": "chauncey",
-      "text": "Morning report is in your inbox. Before Mon 9am: paste Rank Math fields into the motion post.",
-      "at": "2026-11-01T13:43:59Z"
-    },
-    {
       "who": "bernard",
       "text": "Phone test from Bernard: if your iPhone buzzed, you're all set!",
       "at": "2026-11-01T20:25:19Z"
@@ -249,6 +244,13 @@
       "who": "chauncey",
       "text": "Morning report sent. James: Allen follow-up today, ask Vertec to redeploy Hyperprints",
       "at": "2026-12-11T13:43:48Z"
+    },
+    {
+      "who": "londyn",
+      "text": "High Pine paid the December art invoice. Nothing outstanding right now.",
+      "at": "2026-12-11T15:26:04Z",
+      "intent": "finance",
+      "state": "celebrating"
     }
   ]
 }
