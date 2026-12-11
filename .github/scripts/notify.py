@@ -16,7 +16,7 @@ before = os.environ.get("BEFORE", "")
 old = load(before) if before and set(before) != {"0"} else []
 new = load("HEAD")
 last = max((u.get("at", "") for u in old), default="")
-ROUTES = {"business": "chauncey", "seo": "gary", "social_media": "bernard", "companion": "londyn", "cross_functional": "chauncey"}
+ROUTES = {"business": "chauncey", "seo": "gary", "social_media": "bernard", "finance": "londyn", "companion": "londyn", "cross_functional": "chauncey"}
 
 def speaker(u):
     who = str(u.get("speakerId") or u.get("who") or "").lower()

@@ -15,9 +15,9 @@ Edit `status.json` and add one entry to the end of `updates`:
 - `at`: the current time in UTC, ISO 8601 with a `Z`. It must be later than every other entry, or the app treats it as old news.
 - Optional (app 2.0+), from the DigitalCrew message contract:
   - `speakerId` can be used instead of `who`.
-  - `intent`: `business`, `seo`, `social_media`, `companion` or `cross_functional`. Used only when there is no `who`/`speakerId`; the lead for that intent speaks (business and cross_functional go to Chauncey). One person speaks per entry, never all four.
+  - `intent`: `business`, `seo`, `social_media`, `finance`, `companion` or `cross_functional`. Used only when there is no `who`/`speakerId`; the lead for that intent speaks (business and cross_functional go to Chauncey, finance to Londyn). One person speaks per entry, never all four.
   - `state`: a state name from that character's `animations.json`, such as `celebrating`, `typing` or `reading`. Bust-only states (most of Bernard's) appear as a small picture in the bubble. Unavailable states fall back to talking.
-  - `expressionAsset` (e.g. `expression_happy`) and `reactionAsset` (e.g. `reaction_rank_up`): asset ids from that character's manifest.
+  - `expressionAsset` (e.g. `expression_happy`), `reactionAsset` (e.g. `reaction_rank_up`) and `propAsset` (e.g. `prop_live_setup`, app 2.1+): asset ids from that character's manifest.
   - These only change what is shown. They never trigger tools, posting or anything outside the app.
 - Keep the newest 50 entries and delete older ones.
 - Commit straight to `main` with a message like `Gary: blog post live`.
