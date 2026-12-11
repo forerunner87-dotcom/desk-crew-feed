@@ -2,8 +2,8 @@
 import json, os, subprocess, urllib.request
 
 TOPIC = os.environ["NTFY_TOPIC"]
-NAMES = {"chauncey": "Chauncey", "gary": "Gary", "bernard": "Bernard"}
-TAGS = {"chauncey": "clipboard", "gary": "mag", "bernard": "iphone"}
+NAMES = {"chauncey": "Chauncey", "gary": "Gary", "bernard": "Bernard", "londyn": "Londyn"}
+TAGS = {"chauncey": "clipboard", "gary": "mag", "bernard": "iphone", "londyn": "moneybag"}
 
 def load(ref):
     try:
