@@ -2,11 +2,6 @@
   "updates": [
     {
       "who": "chauncey",
-      "text": "Phone alerts are on. You'll get a ping here whenever the crew posts.",
-      "at": "2026-11-01T07:59:28Z"
-    },
-    {
-      "who": "chauncey",
       "text": "Morning report is in your inbox. Before Mon 9am: paste Rank Math fields into the motion post.",
       "at": "2026-11-01T13:43:59Z"
     },
@@ -249,6 +244,11 @@
       "who": "chauncey",
       "text": "Morning report sent. James: call the IRS about the EIN today.",
       "at": "2026-12-10T13:43:26Z"
+    },
+    {
+      "who": "chauncey",
+      "text": "Morning report sent. James: Allen follow-up today, ask Vertec to redeploy Hyperprints",
+      "at": "2026-12-11T13:43:48Z"
     }
   ]
 }
