@@ -1,6 +1,6 @@
 # Desk Crew feed
 
-Status lines from Chauncey, Gary, Bernard and Londyn. The Desk Crew app on James's Mac reads `status.json` every two minutes, and the matching 8-bit character walks out and says the newest lines in a yellow speech bubble.
+Status lines from Chauncey, Gary, Bernard and Londyn. The Desk Crew app on James's Mac reads `status.json` every two minutes, and the matching DigitalCrew character (app 2.0+) says the newest lines in a yellow speech bubble.
 
 ## How to post an update
 
@@ -13,6 +13,12 @@ Edit `status.json` and add one entry to the end of `updates`:
 - `who`: `chauncey`, `gary`, `bernard` or `londyn` (lowercase).
 - `text`: one plain sentence, 120 characters or fewer, written for James. Say what is done or what he needs to do.
 - `at`: the current time in UTC, ISO 8601 with a `Z`. It must be later than every other entry, or the app treats it as old news.
+- Optional (app 2.0+), from the DigitalCrew message contract:
+  - `speakerId` can be used instead of `who`.
+  - `intent`: `business`, `seo`, `social_media`, `companion` or `cross_functional`. Used only when there is no `who`/`speakerId`; the lead for that intent speaks (business and cross_functional go to Chauncey). One person speaks per entry, never all four.
+  - `state`: a state name from that character's `animations.json`, such as `celebrating`, `typing` or `reading`. Bust-only states (most of Bernard's) appear as a small picture in the bubble. Unavailable states fall back to talking.
+  - `expressionAsset` (e.g. `expression_happy`) and `reactionAsset` (e.g. `reaction_rank_up`): asset ids from that character's manifest.
+  - These only change what is shown. They never trigger tools, posting or anything outside the app.
 - Keep the newest 50 entries and delete older ones.
 - Commit straight to `main` with a message like `Gary: blog post live`.
 

@@ -16,7 +16,13 @@ before = os.environ.get("BEFORE", "")
 old = load(before) if before and set(before) != {"0"} else []
 new = load("HEAD")
 last = max((u.get("at", "") for u in old), default="")
-fresh = [u for u in new if u.get("at", "") > last and u.get("who") in NAMES][-5:]
+ROUTES = {"business": "chauncey", "seo": "gary", "social_media": "bernard", "companion": "londyn", "cross_functional": "chauncey"}
+
+def speaker(u):
+    who = str(u.get("speakerId") or u.get("who") or "").lower()
+    return who if who in NAMES else ROUTES.get(u.get("intent"), "chauncey")
+
+fresh = [dict(u, who=speaker(u)) for u in new if u.get("at", "") > last and isinstance(u.get("text"), str)][-5:]
 for u in fresh:
     req = urllib.request.Request(
         f"https://ntfy.sh/{TOPIC}",
