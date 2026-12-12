@@ -1,11 +1,6 @@
 {
   "updates": [
     {
-      "who": "bernard",
-      "text": "Phone test from Bernard: if your iPhone buzzed, you're all set!",
-      "at": "2026-11-01T20:25:19Z"
-    },
-    {
       "who": "gary",
       "text": "Second phone test from Gary. Buzz buzz!",
       "at": "2026-11-01T20:32:24Z"
@@ -251,6 +246,11 @@
       "at": "2026-12-11T15:26:04Z",
       "intent": "finance",
       "state": "celebrating"
+    },
+    {
+      "who": "chauncey",
+      "text": "Morning report sent. James: get Allen's OK on the 8 CAPE posts",
+      "at": "2026-12-12T13:43:27Z"
     }
   ]
 }
