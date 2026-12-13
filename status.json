@@ -1,11 +1,6 @@
 {
   "updates": [
     {
-      "who": "gary",
-      "text": "Second phone test from Gary. Buzz buzz!",
-      "at": "2026-11-01T20:32:24Z"
-    },
-    {
       "who": "chauncey",
       "text": "Third phone test from Chauncey. Checking in!",
       "at": "2026-11-01T20:35:09Z"
@@ -251,6 +246,11 @@
       "who": "chauncey",
       "text": "Morning report sent. James: get Allen's OK on the 8 CAPE posts",
       "at": "2026-12-12T13:43:27Z"
+    },
+    {
+      "who": "chauncey",
+      "text": "Morning report sent. James: post the IG highlights and pick a LinkedIn banner",
+      "at": "2026-12-13T13:43:21Z"
     }
   ]
 }
