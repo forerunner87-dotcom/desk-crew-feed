@@ -2,11 +2,6 @@
   "updates": [
     {
       "who": "bernard",
-      "text": "Motion blog promo is live on Facebook and Instagram.",
-      "at": "2026-11-02T18:20:21Z"
-    },
-    {
-      "who": "bernard",
       "text": "November is booked: 3 feed posts and 4 Instagram Stories scheduled. Blog promos wait on James's OK.",
       "at": "2026-11-02T20:54:49Z"
     },
@@ -251,6 +246,12 @@
       "who": "chauncey",
       "text": "Morning report sent. James: send Allen the kickoff reply and fax the SS-4",
       "at": "2026-12-15T13:43:18Z"
+    },
+    {
+      "who": "londyn",
+      "text": "Books email is in your inbox. CAPE paid month 1, nothing outstanding. Send the Jan 1 invoices around Dec 29.",
+      "at": "2026-12-15T13:50:48Z",
+      "intent": "finance"
     }
   ]
 }
