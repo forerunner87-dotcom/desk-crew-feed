@@ -1,11 +1,6 @@
 {
   "updates": [
     {
-      "who": "bernard",
-      "text": "November is booked: 3 feed posts and 4 Instagram Stories scheduled. Blog promos wait on James's OK.",
-      "at": "2026-11-02T20:54:49Z"
-    },
-    {
       "who": "chauncey",
       "text": "Morning report is in your inbox. Rebrand picks and contract details are waiting on you.",
       "at": "2026-11-04T13:43:37Z"
@@ -252,6 +247,11 @@
       "text": "Books email is in your inbox. CAPE paid month 1, nothing outstanding. Send the Jan 1 invoices around Dec 29.",
       "at": "2026-12-15T13:50:48Z",
       "intent": "finance"
+    },
+    {
+      "who": "chauncey",
+      "text": "Morning report sent. James: OK Bernard's two reels and the 11 posters",
+      "at": "2026-12-16T13:43:58Z"
     }
   ]
 }
