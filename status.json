@@ -2,11 +2,6 @@
   "updates": [
     {
       "who": "chauncey",
-      "text": "Morning report sent. James: business card pick and LLC filing are waiting on you.",
-      "at": "2026-11-06T13:45:46Z"
-    },
-    {
-      "who": "chauncey",
       "text": "Morning report sent. James: confirm your final business card pick.",
       "at": "2026-11-07T13:43:23Z"
     },
@@ -252,6 +247,11 @@
       "who": "chauncey",
       "text": "Morning report sent. James: Allen's answers on CAPE Posts 4 and 5 are due Thursday",
       "at": "2026-12-23T13:43:10Z"
+    },
+    {
+      "who": "chauncey",
+      "text": "Morning report sent. James: CAPE Posts 4 and 5 need Allen's answers today",
+      "at": "2026-12-24T13:42:59Z"
     }
   ]
 }
