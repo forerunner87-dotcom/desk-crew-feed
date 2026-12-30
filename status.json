@@ -2,11 +2,6 @@
   "updates": [
     {
       "who": "chauncey",
-      "text": "Morning report sent. James: OK the ACH update and flush the GoDaddy cache.",
-      "at": "2026-11-09T13:44:20Z"
-    },
-    {
-      "who": "chauncey",
       "text": "Morning report sent. James: send Nick his proposal and flush the GoDaddy cache.",
       "at": "2026-11-10T13:46:29Z"
     },
@@ -252,6 +247,11 @@
       "who": "chauncey",
       "text": "Morning report is in your inbox. The CAPE CSA post needs Allen's OK today.",
       "at": "2026-12-29T13:43:30Z"
+    },
+    {
+      "who": "chauncey",
+      "text": "Morning report is in your inbox. Swap Thursday's CAPE graphic in Zoho and send the van wrap contract.",
+      "at": "2026-12-30T13:43:43Z"
     }
   ]
 }
