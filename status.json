@@ -2,11 +2,6 @@
   "updates": [
     {
       "who": "chauncey",
-      "text": "Morning report sent. James: send Nick his proposal and flush the GoDaddy cache.",
-      "at": "2026-11-10T13:46:29Z"
-    },
-    {
-      "who": "chauncey",
       "text": "Morning report sent. James: set up the High Pine contract and send Wired Up LIVE prices.",
       "at": "2026-11-11T13:44:34Z"
     },
@@ -252,6 +247,11 @@
       "who": "chauncey",
       "text": "Morning report is in your inbox. Swap Thursday's CAPE graphic in Zoho and send the van wrap contract.",
       "at": "2026-12-30T13:43:43Z"
+    },
+    {
+      "who": "chauncey",
+      "text": "Morning report is in your inbox. Two Jan 1 invoices still need to go out.",
+      "at": "2026-12-31T13:43:21Z"
     }
   ]
 }
